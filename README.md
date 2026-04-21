@@ -143,5 +143,7 @@ The Fitness Launcher operates entirely on your local machine. Status checks are 
 | Mixed status | *(coming soon)* |
 | All apps offline | *(coming soon)* |
 
-⚠️ Disclaimer
+---
+
+## ⚠️ Disclaimer
 Use this application at your own risk. The authors and contributors are not responsible for any injuries, health issues, data loss, or damages arising from the use of this software. Always consult a qualified professional before making health or fitness decisions based on this app's output.
